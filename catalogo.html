@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Pratos Mineiros | Sabores de Minas</title>
+    <meta name="description" content="Consulte um catálogo de pratos da culinária mineira, pesquise receitas, filtre categorias e marque seus favoritos.">
+    <link rel="canonical" href="https://speedlx.github.io/saboresdeminas/catalogo.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="catalogo.js" defer></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+        <div class="topo-conteudo">
+            <p class="marca">🍲 Sabores de Minas</p>
+            <h1>Catálogo de Pratos Mineiros</h1>
+            <p class="subtitulo">Conheça alguns sabores tradicionais de Minas Gerais.</p>
+        </div>
+
+        <div class="controles-topo">
+            <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu-principal">☰ Menu</button>
+            <button type="button" id="btn-tema" aria-pressed="false">🌙 Tema escuro</button>
+        </div>
+        <nav id="menu-principal" aria-label="Navegação principal">
+            <ul>
+                <li><a href="index.html" >🏠 Início</a></li>
+                <li><a href="index.html#pratos">🍽️ Pratos típicos</a></li>
+                <li><a href="historia.html" >📖 História da culinária</a></li>
+                <li><a href="catalogo.html" aria-current="page">🍲 Catálogo de pratos</a></li>
+                <li><a href="index.html#contato">✉️ Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <section class="secao catalogo" aria-labelledby="titulo-catalogo">
+            <p class="chamada">🍽️ Sabores para conhecer</p>
+            <h2 id="titulo-catalogo">Nosso catálogo</h2>
+            <p class="introducao">
+                Pesquise pelo nome ou ingrediente, escolha uma categoria e organize
+                os pratos. Você também pode marcar seus favoritos.
+            </p>
+
+            <div id="botoes-categoria" class="botoes-filtro" role="group" aria-label="Filtrar pratos por categoria">
+                <button type="button" data-categoria="todas" class="ativo" aria-pressed="true">Todas</button>
+            </div>
+
+            <form id="filtros-catalogo" class="filtros-catalogo">
+                <div>
+                    <label for="busca-prato">Buscar prato</label>
+                    <input type="search" id="busca-prato" name="busca"
+                           placeholder="Nome ou ingrediente">
+                </div>
+
+                <div>
+                    <label for="categoria-prato">Categoria</label>
+                    <select id="categoria-prato" name="categoria">
+                        <option value="">Todas as categorias</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="ordem-prato">Ordenar por</label>
+                    <select id="ordem-prato" name="ordem">
+                        <option value="nome">Nome</option>
+                        <option value="tempo">Tempo de preparo</option>
+                    </select>
+                </div>
+            </form>
+
+            <p id="resumo-catalogo" class="resumo-catalogo" aria-live="polite">
+                Carregando os pratos...
+            </p>
+
+            <p id="mensagem-vazia" class="mensagem-vazia" hidden>
+                Nenhum prato foi encontrado. Tente mudar a busca ou a categoria.
+            </p>
+
+            <div id="lista-pratos" class="grade-catalogo"></div>
+        </section>
+    </main>
+
+    <dialog id="detalhe-prato" class="dialog-prato">
+        <img id="imagem-detalhe" src="imagens/pao-de-queijo.webp" alt="Prato da culinária mineira">
+        <div class="conteudo-dialog">
+            <h2 id="titulo-detalhe">Detalhes do prato</h2>
+            <p id="texto-detalhe"></p>
+            <button type="button" id="fechar-detalhe">Fechar</button>
+        </div>
+    </dialog>
+
+    <template id="modelo-prato">
+        <article class="cartao-catalogo">
+            <div class="texto-cartao">
+                <p class="categoria-cartao"></p>
+                <h3 class="nome-cartao"></h3>
+                <p class="ingredientes-cartao"></p>
+                <p class="tempo-cartao"></p>
+                <p class="local-cartao"></p>
+                <p class="tags-cartao"></p>
+            </div>
+            <div class="acoes-cartao">
+                <button type="button" class="botao-detalhe">Ver detalhes</button>
+                <button type="button" class="botao-favorito" aria-pressed="false">☆ Favoritar</button>
+            </div>
+        </article>
+    </template>
+
+    <footer class="rodape">
+        <p><strong>🍲 Sabores de Minas</strong> — um trabalho sobre a culinária mineira.</p>
+        <address>
+            Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico
+        </address>
+        <p class="creditos">Página desenvolvida para a atividade de Linguagem de Script para Web.</p>
+        <p class="data-atualizacao">Conteúdo organizado em <time datetime="2026-11-30">novembro de 2026</time>.</p>
+    </footer>
+</body>
+</html>

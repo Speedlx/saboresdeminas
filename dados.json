@@ -1,0 +1,272 @@
+[
+    {
+        "id": 1,
+        "nome": "Pão de queijo",
+        "categoria": "Quitanda",
+        "tempoPreparo": 45,
+        "tradicional": true,
+        "ingredientes": [
+            "polvilho",
+            "queijo",
+            "ovos",
+            "leite"
+        ],
+        "tags": [
+            "café da manhã",
+            "lanche",
+            "queijo"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/pao-de-queijo.webp"
+    },
+    {
+        "id": 2,
+        "nome": "Feijão tropeiro",
+        "categoria": "Prato principal",
+        "tempoPreparo": 50,
+        "tradicional": true,
+        "ingredientes": [
+            "feijão",
+            "farinha",
+            "ovos",
+            "temperos"
+        ],
+        "tags": [
+            "almoço",
+            "feijão",
+            "comida caseira"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/feijao-tropeiro.webp"
+    },
+    {
+        "id": 3,
+        "nome": "Frango com quiabo",
+        "categoria": "Prato principal",
+        "tempoPreparo": 60,
+        "tradicional": true,
+        "ingredientes": [
+            "frango",
+            "quiabo",
+            "alho",
+            "cebola"
+        ],
+        "tags": [
+            "almoço",
+            "comida caseira",
+            "angu"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/frango-com-quiabo.webp"
+    },
+    {
+        "id": 4,
+        "nome": "Tutu de feijão",
+        "categoria": "Acompanhamento",
+        "tempoPreparo": 40,
+        "tradicional": true,
+        "ingredientes": [
+            "feijão",
+            "farinha de mandioca",
+            "alho",
+            "cebola"
+        ],
+        "tags": [
+            "feijão",
+            "almoço",
+            "farinha"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/tutu-de-feijao.webp"
+    },
+    {
+        "id": 5,
+        "nome": "Vaca atolada",
+        "categoria": "Prato principal",
+        "tempoPreparo": 90,
+        "tradicional": true,
+        "ingredientes": [
+            "costela bovina",
+            "mandioca",
+            "alho",
+            "cebola"
+        ],
+        "tags": [
+            "almoço",
+            "jantar",
+            "mandioca"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/vaca-atolada.webp"
+    },
+    {
+        "id": 6,
+        "nome": "Canjiquinha",
+        "categoria": "Prato principal",
+        "tempoPreparo": 70,
+        "tradicional": true,
+        "ingredientes": [
+            "canjiquinha",
+            "carne suína",
+            "temperos"
+        ],
+        "tags": [
+            "milho",
+            "almoço",
+            "jantar"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/canjiquinha-quirera.webp"
+    },
+    {
+        "id": 7,
+        "nome": "Leitão à pururuca",
+        "categoria": "Prato principal",
+        "tempoPreparo": 150,
+        "tradicional": true,
+        "ingredientes": [
+            "carne suína",
+            "sal",
+            "temperos"
+        ],
+        "tags": [
+            "comemorações",
+            "almoço",
+            "carne suína"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/leitao-a-pururuca.webp"
+    },
+    {
+        "id": 8,
+        "nome": "Goiabada cascão",
+        "categoria": "Doce",
+        "tempoPreparo": 80,
+        "tradicional": true,
+        "ingredientes": [
+            "goiaba",
+            "açúcar"
+        ],
+        "tags": [
+            "sobremesa",
+            "goiaba",
+            "Romeu e Julieta"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/goiabada-cascao.webp"
+    },
+    {
+        "id": 9,
+        "nome": "Bolo de fubá",
+        "categoria": "Quitanda",
+        "tempoPreparo": 50,
+        "tradicional": true,
+        "ingredientes": [
+            "fubá",
+            "ovos",
+            "leite",
+            "açúcar"
+        ],
+        "tags": [
+            "café da tarde",
+            "lanche",
+            "milho"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/bolo-de-fuba.webp"
+    },
+    {
+        "id": 10,
+        "nome": "Angu",
+        "categoria": "Acompanhamento",
+        "tempoPreparo": 25,
+        "tradicional": true,
+        "ingredientes": [
+            "fubá",
+            "água",
+            "sal"
+        ],
+        "tags": [
+            "milho",
+            "acompanhamento",
+            "comida caseira"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/tutu-de-feijao.webp"
+    },
+    {
+        "id": 11,
+        "nome": "Broa de fubá",
+        "categoria": "Quitanda",
+        "tempoPreparo": 45,
+        "tradicional": true,
+        "ingredientes": [
+            "fubá",
+            "farinha de trigo",
+            "ovos",
+            "açúcar"
+        ],
+        "tags": [
+            "café da tarde",
+            "lanche",
+            "milho"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/bolo-de-fuba.webp"
+    },
+    {
+        "id": 12,
+        "nome": "Queijo minas artesanal",
+        "categoria": "Queijo",
+        "tempoPreparo": 0,
+        "tradicional": true,
+        "ingredientes": [
+            "leite",
+            "coalho",
+            "sal"
+        ],
+        "tags": [
+            "queijo",
+            "quitanda",
+            "produto artesanal"
+        ],
+        "local": {
+            "estado": "Minas Gerais",
+            "regiao": "Diversas regiões"
+        },
+        "foto": "imagens/pao-de-queijo.webp"
+    }
+]
